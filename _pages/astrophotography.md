@@ -4,15 +4,27 @@ title: "Astrophotography"
 author_profile: true
 ---
 
-{% include toc toc_levels="2" %}
 {% include base_path %}
 
-<div style="height:140px;"></div>
+---------
+
+<div style="width:100%; height:250px; overflow:hidden;">
+    <img src="{{ base_path }}/images/astrophotography/VAO_domes.jpg"
+         alt="VAO Domes"
+         style="width:100%; height:100%; object-fit:cover; object-position:35% center;">
+</div>
+
+---------
 
 <div style="height:20px;"></div>
 
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
+{% include toc toc_levels="2" %}
+
+<div style="height:140px;"></div>
+
+---------
 
 ## Solar-System Objects
 
@@ -24,13 +36,28 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 </figure>
 
 <figure>
+<img src="{{ base_path }}/images/astrophotography/orange_moon.jpeg" alt="Atmospheric Scattering and the Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Atmospheric Scattering and the Moon</figcaption>
+</figure>
+
+<figure>
 <img src="{{ base_path }}/images/astrophotography/waningcrescentmoon.jpeg" alt="Waning Crescent Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Waning Crescent Moon</figcaption>
 </figure>
 
 <figure>
+<img src="{{ base_path }}/images/astrophotography/sunspots.jpg" alt="Dark sunspots on the solar surface" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Dark sunspots on the solar surface/figcaption>
+</figure>
+
+<figure>
 <img src="{{ base_path }}/images/astrophotography/northernlights.jpg" alt="Northern Lights from Iowa City" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Northern Lights from Iowa City</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/moon_closeup.jpg" alt="Close up of Lunar surface" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Close up of Lunar surface</figcaption>
 </figure>
 
 <figure>
@@ -41,6 +68,11 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 <figure>
 <img src="{{ base_path }}/images/astrophotography/saturn.jpg" alt="Saturn" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Saturn</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/sungranulation.jpg" alt="Solar surface showing granulation" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Solar surface showing granulation</figcaption>
 </figure>
 
 </div>
@@ -114,7 +146,7 @@ style="width:90%; height:90%; object-fit:cover; transform:scale(2.0); transform-
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/phantomgalaxy.jpg" alt="Phantom Galaxy (M74/NGC 628)" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<img src="{{ base_path }}/images/astrophotography/phantom_galaxy.jpg" alt="Phantom Galaxy (M74/NGC 628)" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Phantom Galaxy (M74/NGC 628)</figcaption>
 </figure>
 
