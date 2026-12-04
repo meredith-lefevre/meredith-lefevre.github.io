@@ -36,7 +36,7 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/orange_moon.jpeg" alt="Atmospheric Scattering and the Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<img src="{{ base_path }}/images/astrophotography/orange_moon.jpg" alt="Atmospheric Scattering and the Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Atmospheric Scattering and the Moon</figcaption>
 </figure>
 
