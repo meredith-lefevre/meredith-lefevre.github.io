@@ -14,7 +14,6 @@ author_profile: true
          style="width:100%; height:100%; object-fit:cover; object-position:35% center;">
 </div>
 
----------
 
 <div style="height:20px;"></div>
 
@@ -26,7 +25,7 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 
 ---------
 
-## Solar-System Objects
+## Solar-System Objects                                                                                                            
 
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
 
