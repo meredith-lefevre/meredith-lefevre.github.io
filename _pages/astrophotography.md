@@ -4,13 +4,50 @@ title: "Astrophotography"
 author_profile: true
 ---
 
+{% include toc toc_levels="2" %}
 {% include base_path %}
+
+<div style="height:140px;"></div>
 
 <div style="height:20px;"></div>
 
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
-## Images
+
+## Solar-System Objects
+
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/fullmoon.jpg" alt="Full Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover; object-position:center 34%;">
+<figcaption style="text-align:center; width:90%;">Full Moon</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/waningcrescentmoon.jpeg" alt="Waning Crescent Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Waning Crescent Moon</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/northernlights.jpg" alt="Northern Lights from Iowa City" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Northern Lights from Iowa City</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/lunareclipse.jpg" alt="Lunar Eclipse (August 27th, 2026)" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Lunar Eclipse (August 27th, 2026)</figcaption>
+</figure>
+
+<figure>
+<img src="{{ base_path }}/images/astrophotography/saturn.jpg" alt="Saturn" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Saturn</figcaption>
+</figure>
+
+</div>
+
+<div style="height:20px;"></div>
+
+## Galaxies and Nebulae
 
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
 
@@ -21,11 +58,6 @@ alt="Whirlpool Galaxy"
 style="width:90%; height:90%; object-fit:cover; transform:scale(1.5); transform-origin:center;">
 </div>
 <figcaption style="text-align:center; width:90%;">Whirlpool Galaxy (M51)</figcaption>
-</figure>
-
-<figure>
-<img src="{{ base_path }}/images/astrophotography/fullmoon.jpg" alt="Full Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover; object-position:center 34%;">
-<figcaption style="text-align:center; width:90%;">Full Moon</figcaption>
 </figure>
 
 <figure>
@@ -48,11 +80,6 @@ style="width:90%; height:90%; object-fit:cover; transform:scale(2.0); transform-
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/waningcrescentmoon.jpeg" alt="Waning Crescent Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Waning Crescent Moon</figcaption>
-</figure>
-
-<figure>
 <img src="{{ base_path }}/images/astrophotography/splintergalaxy.jpg" alt="Splinter Galaxy" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
 <figcaption style="text-align:center; width:90%;">Splinter Galaxy (NGC 5907)</figcaption>
 </figure>
@@ -63,27 +90,12 @@ style="width:90%; height:90%; object-fit:cover; transform:scale(2.0); transform-
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/northernlights.jpg" alt="Northern Lights from Iowa City" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Northern Lights from Iowa City</figcaption>
-</figure>
-
-<figure>
 <div style="width:90%; aspect-ratio:1/1; overflow:hidden;">
 <img src="{{ base_path }}/images/astrophotography/cocoongalaxy.jpg"
 alt="Cocoon Galaxy"
 style="width:90%; height:90%; object-fit:cover; transform:scale(2.0); transform-origin:center;">
 </div>
 <figcaption style="text-align:center; width:90%;">Cocoon Galaxy (IC 5146)</figcaption>
-</figure>
-
-<figure>
-<img src="{{ base_path }}/images/astrophotography/lunareclipse.jpg" alt="Lunar Eclipse (August 27th, 2026)" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Lunar Eclipse (August 27th, 2026)</figcaption>
-</figure>
-
-<figure>
-<img src="{{ base_path }}/images/astrophotography/saturn.jpg" alt="Saturn" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Saturn</figcaption>
 </figure>
 
 <figure>
