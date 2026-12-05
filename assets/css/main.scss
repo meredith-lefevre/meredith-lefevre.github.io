@@ -66,3 +66,13 @@
   width: 100% !important;
   margin: 1em 0 2em 0 !important;
 }
+
+.toc {
+  max-width: none !important;
+  box-sizing: border-box;
+}
+
+.page__content .toc {
+  width: 100% !important;
+  max-width: none !important;
+}
