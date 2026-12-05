@@ -62,16 +62,16 @@
 }
 
 .toc {
+  display: block !important;
   float: none !important;
   width: 100% !important;
-  margin: 1em 0 2em 0 !important;
-}
-
-.toc {
   max-width: none !important;
-  box-sizing: border-box;
+  box-sizing: border-box !important;
+  margin: 1em 0 2em 0 !important;
+  clear: both !important;
 }
 
+.page__content > .toc,
 .page__content .toc {
   width: 100% !important;
   max-width: none !important;
