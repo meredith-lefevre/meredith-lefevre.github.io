@@ -11,7 +11,7 @@ author_profile: true
 <div style="width:100%; height:250px; overflow:hidden;">
     <img src="{{ base_path }}/images/astrophotography/VAO_domes.jpg"
          alt="VAO Domes"
-         style="width:100%; height:100%; object-fit:cover; object-position:35% center;">
+         style="width:100%; height:100%; object-fit:cover; object-position:40% center;">
 </div>
 
 
@@ -23,7 +23,7 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 
 <div style="height:140px;"></div>
 
----------
+
 
 ## Solar-System Objects                                                                                                            
 
