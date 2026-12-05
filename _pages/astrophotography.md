@@ -11,7 +11,7 @@ author_profile: true
 <div style="width:100%; height:250px; overflow:hidden;">
     <img src="{{ base_path }}/images/astrophotography/VAO_domes.jpg"
          alt="VAO Domes"
-         style="width:100%; height:100%; object-fit:cover; object-position:50% center;">
+         style="width:100%; height:100%; object-fit:cover; object-position:75% center;">
 </div>
 
 
