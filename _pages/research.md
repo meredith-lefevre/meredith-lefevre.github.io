@@ -47,7 +47,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_DereddenedOPTCMD.png"
          alt="Dereddened optical CMD of cluster-selected HeB stars."
-         style="width:85%; height:auto; border-radius:0; display:block; margin:auto;">
+         style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
     <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
         Dereddened optical CMD showing RSGs in red and BSGs in blue, with Padova isochrones for reference.
     </figcaption>
@@ -55,7 +55,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_IRCMD.png"
          alt="Infrared CMD of PHAT stars and selected HeB stars."
-         style="width:85%; height:auto; border-radius:0; display:block; margin:auto;">
+         style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
     <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
         Infrared CMD showing selected RSGs and BSGs alongside the RSG selection criteria from Dai et al. (2025).
     </figcaption>
@@ -63,7 +63,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_CCD.png"
          alt="Color-color diagram of PHAT stars and selected HeB stars."
-         style="width:85%; height:auto; border-radius:0; display:block; margin:auto;">
+         style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
     <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
         Color-color diagram showing the separation of main-sequence stars, foreground stars, BSGs, and RSGs.
     </figcaption>
@@ -79,7 +79,7 @@ I developed a PHAT-wide RSG selection using near-infrared color-magnitude criter
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_RSGagebinsplots.png"
              alt="RSG population properties as a function of cluster age."
-             style="width:50%; height:auto; display:block;">
+             style="width:100%; height:auto; display:block;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             RSG counts (top) and production efficiency per unit cluster mass (bottom) across cluster age bins. Points show mean ages with Poisson uncertainties; gray bars indicate bin widths.
@@ -89,7 +89,7 @@ I developed a PHAT-wide RSG selection using near-infrared color-magnitude criter
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_RSGStatsTable.png"
              alt="RSG and associated cluster counts for each sample."
-             style="width:70%; height:auto; display:block;">
+             style="width:100%; height:auto; display:block;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             RSG and cluster counts for the cluster CMD selection, PHAT-wide selection, and Dai et al. (2025) catalog.
@@ -107,7 +107,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_UVExcess.png"
              alt="Color-color diagram showing UV-excess binary candidates among RSGs."
-             style="width:50%; height:auto; display:block;">
+             style="width:75%; height:auto; display:block;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             Color-color diagram showing single RSGs (red) and UV-excess binary candidates (purple), with the PHAT-wide sample in gray. The dashed line marks the candidate selection boundary.
@@ -117,7 +117,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_BinaryTable.png"
              alt="Binary candidate fractions for cluster-associated and field RSGs."
-             style="width:70%; height:auto; display:block;">
+             style="width:100%; height:auto; display:block;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             Candidate binary fractions for cluster-associated and field RSG populations.
