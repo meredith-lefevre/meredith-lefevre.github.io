@@ -20,7 +20,9 @@ classes: wide
 
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
-{% include toc toc_levels="2" %}
+<div style="margin-left: 0; padding-left: 0; width: 100%;">
+    {% include toc toc_levels="2" %}
+</div>
 
 <div style="height:140px;"></div>
 
@@ -41,13 +43,13 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/waningcrescentmoon.jpeg" alt="Waning Crescent Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Waning Crescent Moon</figcaption>
+<img src="{{ base_path }}/images/astrophotography/sunspots.jpg" alt="Dark sunspots on the solar surface" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Dark sunspots on the solar surface</figcaption>
 </figure>
 
 <figure>
-<img src="{{ base_path }}/images/astrophotography/sunspots.jpg" alt="Dark sunspots on the solar surface" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
-<figcaption style="text-align:center; width:90%;">Dark sunspots on the solar surface</figcaption>
+<img src="{{ base_path }}/images/astrophotography/waningcrescentmoon.jpeg" alt="Waning Crescent Moon" style="width:90%; aspect-ratio:1/1; object-fit:cover;">
+<figcaption style="text-align:center; width:90%;">Waning Crescent Moon</figcaption>
 </figure>
 
 <figure>
