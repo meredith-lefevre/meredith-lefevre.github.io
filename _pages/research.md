@@ -156,6 +156,8 @@ CVs are broadly classified according to the strength of the WD's magnetic field,
     </figcaption>
 </figure>
 
+<div style="height:20px;"></div>
+
 To address these classification challenges, I am performing time-domain analysis of X-ray light curves for approximately 34 Galactic Center sources. X-ray light curves track changes in source brightness over time, revealing periodic signals associated with physical processes within each binary system. By searching for variability associated with WD spin and orbital periods, I aim to identify signatures of different CV subtypes and better constrain their accretion geometries.
 
 My work involves incorporating periodicity search algorithms into a software pipeline for processing and analyzing Chandra light curves. Current efforts focus on identifying candidate periodic signals, characterizing X-ray variability, and evaluating potential classifications for each source. Ultimately, distinguishing between magnetic and non-magnetic CVs will help refine WD mass estimates, investigate the unusually low masses inferred for the Galactic Center population, and improve our understanding of accreting compact binary systems.
