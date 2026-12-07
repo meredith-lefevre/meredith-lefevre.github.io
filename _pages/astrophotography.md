@@ -3,6 +3,8 @@ permalink: /astrophotography/
 title: "Astrophotography"
 author_profile: true
 classes: wide
+toc: true
+toc_label: "Table of Contents"
 ---
 
 {% include base_path %}
@@ -12,7 +14,7 @@ classes: wide
 <div style="width:100%; height:250px; overflow:hidden;">
     <img src="{{ base_path }}/images/astrophotography/VAO_domes.jpg"
          alt="VAO Domes"
-         style="width:100%; height:100%; object-fit:cover; object-position:75% center;">
+         style="width:100%; height:100%; object-fit:cover; object-position:100% center;">
 </div>
 
 
@@ -20,9 +22,6 @@ classes: wide
 
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
-<div style="margin-left: 0; padding-left: 0; width: 100%;">
-    {% include toc toc_levels="2" %}
-</div>
 
 <div style="height:140px;"></div>
 
