@@ -2,6 +2,7 @@
 permalink: /astrophotography/
 title: "Astrophotography"
 author_profile: true
+classes: wide
 ---
 
 {% include base_path %}
