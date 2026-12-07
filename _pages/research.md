@@ -23,15 +23,11 @@ As part of the [CIERA REU Program](https://sites.northwestern.edu/cierareu/2026-
 
 <h4 style="font-size:1.2em; margin-bottom:10px;">Introduction</h4>
 
-Massive stars influence galaxy evolution through radiation, stellar winds, and supernovae. Red supergiants (RSGs), an evolved stage of massive-star evolution, provide insight into stellar evolution, mass loss, and Type II supernova progenitors. Binary interactions can further influence their evolution and observable properties.
-
-Using PHAT photometry and the Andromeda Project cluster catalog, I identified helium-burning (HeB) stars and RSGs in M31 clusters. I compared cluster and field RSG populations, examined their relationship with cluster properties, and searched for possible binary companions through ultraviolet (UV) excess.
+Massive stars influence galaxy evolution through radiation, stellar winds, and supernovae. Red supergiants (RSGs), an evolved stage of massive-star evolution, provide insight into stellar evolution, mass loss, and Type II supernova progenitors. Binary interactions can further influence their evolution and observable properties. Using PHAT photometry and the Andromeda Project cluster catalog, I identified helium-burning (HeB) stars and RSGs in M31 clusters. I compared cluster and field RSG populations, examined their relationship with cluster properties, and searched for possible binary companions through ultraviolet (UV) excess.
 
 <h4 style="font-size:1.2em; margin-bottom:10px;">Cluster HeB Star Selection</h4>
 
-I identified cluster members by matching PHAT stars to cluster apertures in the Andromeda Project catalog. Photometric quality cuts were applied to the optical bands while preserving completeness in crowded cluster environments.
-
-HeB candidates were selected using their position in the optical color-magnitude diagram (F475W−F814W vs. F814W) relative to age-matched Padova isochrones. Selection boundaries identified stars brighter than the main-sequence turn-off (MSTO) while separating them from the red giant branch (RGB). Age restrictions helped reduce contamination from older stellar populations.
+I identified cluster members by matching PHAT stars to cluster apertures in the Andromeda Project catalog. Photometric quality cuts were applied to the optical bands while preserving completeness in crowded cluster environments. HeB candidates were selected using their position in the optical color-magnitude diagram (F475W−F814W vs. F814W) relative to age-matched Padova isochrones. Selection boundaries identified stars brighter than the main-sequence turn-off (MSTO) while separating them from the red giant branch (RGB). Age restrictions helped reduce contamination from older stellar populations.
 
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_CMDs.png"
@@ -45,9 +41,7 @@ HeB candidates were selected using their position in the optical color-magnitude
 <h4 style="font-size:1.2em; margin-bottom:10px;">Results</h4>
 <h4 style="font-size:1em; margin-bottom:10px;">Cluster RSG Sample</h4>
 
-I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs. The populations were separated using F110W−F160W color, with RSGs defined by F110W−F160W ≥ 0.78. Some contamination from yellow supergiants may remain.
-
-RSG-hosting clusters span log(age/yr) = 6.60–8.00, with approximately 58% of RSGs in the oldest age bin (7.75–8.00). I also calculated RSG production efficiency as a function of cluster mass.
+I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs. The populations were separated using F110W−F160W color, with RSGs defined by F110W−F160W ≥ 0.78. Some contamination from yellow supergiants may remain. RSG-hosting clusters span log(age/yr) = 6.60–8.00, with approximately 58% of RSGs in the oldest age bin (7.75–8.00). I also calculated RSG production efficiency as a function of cluster mass.
 
 <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px;">
 <figure style="margin:0;">
@@ -69,7 +63,7 @@ RSG-hosting clusters span log(age/yr) = 6.60–8.00, with approximately 58% of R
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_CCD.png"
          alt="Color-color diagram of PHAT stars and selected HeB stars."
-         style="width:45%; height:auto; border-radius:0; display:block; margin:auto;">
+         style="width:85%; height:auto; border-radius:0; display:block; margin:auto;">
     <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
         Color-color diagram showing the separation of main-sequence stars, foreground stars, BSGs, and RSGs.
     </figcaption>
@@ -78,57 +72,59 @@ RSG-hosting clusters span log(age/yr) = 6.60–8.00, with approximately 58% of R
 
 <h4 style="font-size:1em; margin-bottom:10px;">PHAT-wide RSG Sample</h4>
 
-I developed a PHAT-wide RSG selection using near-infrared color-magnitude criteria and an optical–NIR cut to reduce asymptotic giant branch (AGB) contamination. The selection was based partly on the criteria of Dai et al. (2025), with photometric cuts designed to preserve completeness.
+I developed a PHAT-wide RSG selection using near-infrared color-magnitude criteria and an optical–NIR cut to reduce asymptotic giant branch (AGB) contamination. The selection was based partly on the criteria of Dai et al. (2025), with photometric cuts designed to preserve completeness. The selection identified 5,188 RSGs across PHAT, including 99 cluster-associated stars. For comparison, Dai et al. (2025) identified 2,612 RSGs, including 81 cluster-associated stars. Differences reflect variations in selection criteria and photometric quality cuts.
 
-The selection identified 5,188 RSGs across PHAT, including 99 cluster-associated stars. For comparison, Dai et al. (2025) identified 2,612 RSGs, including 81 cluster-associated stars. Differences reflect variations in selection criteria and photometric quality cuts.
+<div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:20px; align-items:start;">
 
-<div style="text-align:center;">
-    <img src="{{ base_path }}/images/CIERA_RSGagebinsplots.png"
-         alt="RSG population properties as a function of cluster age."
-         style="width:65%; height:auto; border-radius:0;">
+    <figure style="margin:0; min-width:0;">
+        <img src="{{ base_path }}/images/CIERA_RSGagebinsplots.png"
+             alt="RSG population properties as a function of cluster age."
+             style="width:50%; height:auto; display:block;">
 
-    <p style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
-        RSG counts (top) and production efficiency per unit cluster mass (bottom) across cluster age bins. Points show mean ages with Poisson uncertainties; gray bars indicate bin widths.
-    </p>
-</div>
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
+            RSG counts (top) and production efficiency per unit cluster mass (bottom) across cluster age bins. Points show mean ages with Poisson uncertainties; gray bars indicate bin widths.
+        </figcaption>
+    </figure>
 
-<div style="height:40px;"></div>
+    <figure style="margin:0; min-width:0;">
+        <img src="{{ base_path }}/images/CIERA_RSGStatsTable.png"
+             alt="RSG and associated cluster counts for each sample."
+             style="width:70%; height:auto; display:block;">
 
-<div style="text-align:center; margin-top:20px;">
-    <img src="{{ base_path }}/images/CIERA_RSGStatsTable.png"
-         alt="RSG and associated cluster counts for each sample."
-         style="width:85%; height:auto; border-radius:0;">
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
+            RSG and cluster counts for the cluster CMD selection, PHAT-wide selection, and Dai et al. (2025) catalog.
+        </figcaption>
+    </figure>
 
-    <p style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
-        RSG and cluster counts for the cluster CMD selection, PHAT-wide selection, and Dai et al. (2025) catalog.
-    </p>
 </div>
 
 <h4 style="font-size:1.2em; margin-bottom:10px;">Binary Candidates</h4>
 
-I searched for possible binary companions using UV excess, which can reveal hot companions to cool RSGs. Candidates were identified using an F336W−F814W vs. F814W−F160W color-color criterion inspired by Dai et al. (2025). An F336W signal-to-noise ratio greater than 4 ensured reliable UV detections, while F275W was excluded due to its shallower depth.
+I searched for possible binary companions using UV excess, which can reveal hot companions to cool RSGs. Candidates were identified using an F336W−F814W vs. F814W−F160W color-color criterion inspired by Dai et al. (2025). An F336W signal-to-noise ratio greater than 4 ensured reliable UV detections, while F275W was excluded due to its shallower depth. The observed UV excess is consistent with main-sequence companions of approximately 3–5 M⊙ or greater. The candidate binary fraction was 2.18 times higher among cluster-associated RSGs than field RSGs (25.3% vs. 11.6%).
 
-The observed UV excess is consistent with main-sequence companions of approximately 3–5 M⊙ or greater. The candidate binary fraction was 2.18 times higher among cluster-associated RSGs than field RSGs (25.3% vs. 11.6%).
+<div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:20px; align-items:start;">
 
-<figure style="margin:0;">
-    <img src="{{ base_path }}/images/CIERA_UVExcess.png"
-         alt="Color-color diagram showing UV-excess binary candidates among RSGs."
-         style="width:65%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
-        Color-color diagram showing single RSGs (red) and UV-excess binary candidates (purple), with the PHAT-wide sample in gray. The dashed line marks the candidate selection boundary.
-    </figcaption>
-</figure>
+    <figure style="margin:0; min-width:0;">
+        <img src="{{ base_path }}/images/CIERA_UVExcess.png"
+             alt="Color-color diagram showing UV-excess binary candidates among RSGs."
+             style="width:50%; height:auto; display:block;">
 
-<div style="height:40px;"></div>
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
+            Color-color diagram showing single RSGs (red) and UV-excess binary candidates (purple), with the PHAT-wide sample in gray. The dashed line marks the candidate selection boundary.
+        </figcaption>
+    </figure>
 
-<figure style="margin:0;">
-    <img src="{{ base_path }}/images/CIERA_BinaryTable.png"
-         alt="Binary candidate fractions for cluster-associated and field RSGs."
-         style="width:85%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
-        Candidate binary fractions for cluster-associated and field RSG populations.
-    </figcaption>
-</figure>
+    <figure style="margin:0; min-width:0;">
+        <img src="{{ base_path }}/images/CIERA_BinaryTable.png"
+             alt="Binary candidate fractions for cluster-associated and field RSGs."
+             style="width:70%; height:auto; display:block;">
+
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
+            Candidate binary fractions for cluster-associated and field RSG populations.
+        </figcaption>
+    </figure>
+
+</div>
 
 <h4 style="font-size:1.2em; margin-bottom:10px;">Ongoing Work</h4>
 
