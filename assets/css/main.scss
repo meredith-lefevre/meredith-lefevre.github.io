@@ -49,6 +49,14 @@
 .page {
   min-height: 0 !important;
   padding-bottom: 0 !important;
+
+  @include breakpoint($large) {
+    padding-right: 0 !important;
+  }
+
+  @include breakpoint($x-large) {
+    padding-right: 0 !important;
+  }
 }
 
 .page__inner-wrap {
@@ -69,10 +77,4 @@
   box-sizing: border-box !important;
   margin: 1em 0 2em 0 !important;
   clear: both !important;
-}
-
-.page__content > .toc,
-.page__content .toc {
-  width: 100% !important;
-  max-width: none !important;
 }
