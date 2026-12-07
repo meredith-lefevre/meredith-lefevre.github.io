@@ -107,7 +107,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_UVExcess.png"
              alt="Color-color diagram showing UV-excess binary candidates among RSGs."
-             style="width:75%; height:auto; display:block; margin:0 auto;">
+             style="width:90%; height:auto; display:block; margin:0 auto;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             Color-color diagram showing single RSGs (red) and UV-excess binary candidates (purple), with the PHAT-wide sample in gray. The dashed line marks the candidate selection boundary.
@@ -117,7 +117,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
     <figure style="margin:0; min-width:0;">
         <img src="{{ base_path }}/images/CIERA_BinaryTable.png"
              alt="Binary candidate fractions for cluster-associated and field RSGs."
-             style="width:90%; height:auto; display:block; margin:0 auto;">
+             style="width:100%; height:auto; display:block; margin:0 auto;">
 
         <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px;">
             Candidate binary fractions for cluster-associated and field RSG populations.
