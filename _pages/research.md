@@ -31,9 +31,10 @@ I identified cluster members by matching PHAT stars to cluster apertures in the 
 
 <figure style="margin:0;">
     <img src="{{ base_path }}/images/CIERA_CMDs.png"
-         alt="Optical CMD of AP Cluster 980 showing the HeB selection region and age-matched Padova isochrones."
+         alt="Optical CMD of AP Clusters showing the HeB selection region and age-matched Padova isochrones."
          style="width:100%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+
+    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
         Optical CMD of AP Cluster 980 showing the HeB selection region (pink), luminosity cut (purple), color cut (red), and age-matched Padova isochrones.
     </figcaption>
 </figure>
@@ -48,7 +49,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
     <img src="{{ base_path }}/images/CIERA_DereddenedOPTCMD.png"
          alt="Dereddened optical CMD of cluster-selected HeB stars."
          style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
         Dereddened optical CMD showing RSGs in red and BSGs in blue, with Padova isochrones for reference.
     </figcaption>
 </figure>
@@ -56,7 +57,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
     <img src="{{ base_path }}/images/CIERA_IRCMD.png"
          alt="Infrared CMD of PHAT stars and selected HeB stars."
          style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
         Infrared CMD showing selected RSGs and BSGs alongside the RSG selection criteria from Dai et al. (2025).
     </figcaption>
 </figure>
@@ -64,7 +65,7 @@ I identified 424 HeB stars across 237 clusters, including 252 RSGs and 170 BSGs.
     <img src="{{ base_path }}/images/CIERA_CCD.png"
          alt="Color-color diagram of PHAT stars and selected HeB stars."
          style="width:90%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
         Color-color diagram showing the separation of main-sequence stars, foreground stars, BSGs, and RSGs.
     </figcaption>
 </figure>
@@ -81,7 +82,7 @@ I developed a PHAT-wide RSG selection using near-infrared color-magnitude criter
              alt="RSG population properties as a function of cluster age."
              style="width:100%; height:auto; display:block;">
 
-        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
             RSG counts (top) and production efficiency per unit cluster mass (bottom) across cluster age bins. Points show mean ages with Poisson uncertainties; gray bars indicate bin widths.
         </figcaption>
     </figure>
@@ -91,7 +92,7 @@ I developed a PHAT-wide RSG selection using near-infrared color-magnitude criter
              alt="RSG and associated cluster counts for each sample."
              style="width:100%; height:auto; display:block;">
 
-        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
             RSG and cluster counts for the cluster CMD selection, PHAT-wide selection, and Dai et al. (2025) catalog.
         </figcaption>
     </figure>
@@ -109,7 +110,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
              alt="Color-color diagram showing UV-excess binary candidates among RSGs."
              style="width:90%; height:auto; display:block; margin:0 auto;">
 
-        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
             Color-color diagram showing single RSGs (red) and UV-excess binary candidates (purple), with the PHAT-wide sample in gray. The dashed line marks the candidate selection boundary.
         </figcaption>
     </figure>
@@ -119,7 +120,7 @@ I searched for possible binary companions using UV excess, which can reveal hot 
              alt="Binary candidate fractions for cluster-associated and field RSGs."
              style="width:100%; height:auto; display:block; margin:0 auto;">
 
-        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+        <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
             Candidate binary fractions for cluster-associated and field RSG populations.
         </figcaption>
     </figure>
@@ -150,7 +151,7 @@ CVs are broadly classified according to the strength of the WD's magnetic field,
     <img src="{{ base_path }}/files/CV_Types.png" 
          alt="Schematic diagrams of the three main types of cataclysmic variables, arranged by magnetic field strength: dwarf nova (left), intermediate polar (middle), and polar (right.)"
          style="width:95%; height:auto; border-radius:0; display:block; margin:auto;">
-    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin-top:5px; width:85%;">
+    <figcaption style="font-size:0.75em; color:#666; text-align:center; margin:5px auto 0; width:85%;">
         Schematic diagrams of the three main types of cataclysmic variables, arranged by magnetic field strength: dwarf nova (left), intermediate polar (middle), and polar (right).
     </figcaption>
 </figure>
