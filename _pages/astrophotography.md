@@ -3,8 +3,6 @@ permalink: /astrophotography/
 title: "Astrophotography"
 author_profile: true
 classes: wide
-toc: true
-toc_label: "Table of Contents"
 ---
 
 {% include base_path %}
@@ -22,6 +20,8 @@ toc_label: "Table of Contents"
 
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
+
+{% include toc toc_levels="2" %}
 
 <div style="height:140px;"></div>
 
