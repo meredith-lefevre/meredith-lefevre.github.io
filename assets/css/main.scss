@@ -69,12 +69,9 @@
   margin-bottom: 0 !important;
 }
 
-.toc {
-  display: block !important;
-  float: none !important;
-  width: 100% !important;
-  max-width: none !important;
-  box-sizing: border-box !important;
-  margin: 1em 0 2em 0 !important;
-  clear: both !important;
+#markdown-toc {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  float: none;
 }
