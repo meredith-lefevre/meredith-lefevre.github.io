@@ -21,7 +21,9 @@ classes: wide
 Astrophotography is one of my favorite ways to share my passion for astronomy. This page features a collection of images captured during personal observing sessions, public outreach events, and observations at the University of Iowa's Van Allen Observatory.
 
 
-{:toc style="display: block; width: 100%; box-sizing: border-box;"}
+<div class="full-width-toc" markdown="1">
+{% include toc toc_levels="2" %}
+</div>
 
 <div style="height:140px;"></div>
 
