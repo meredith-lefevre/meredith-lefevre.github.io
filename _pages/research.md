@@ -7,7 +7,7 @@ author_profile: true
 {% include toc toc_levels="2" %}
 {% include base_path %}
 
-<div style="height:140px;"></div>
+<div style="height:20px;"></div>
 
 
 ## Red Supergiants in M31: Investigating Binary Candidates in Cluster and Field Environments
