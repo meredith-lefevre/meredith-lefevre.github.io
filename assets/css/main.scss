@@ -75,3 +75,22 @@
   margin-left: 0;
   margin-bottom: 1.5em;
 }
+
+.page__content .sidebar__right {
+  float: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  position: static !important;
+}
+
+.page__content .toc,
+.page__content .toc__menu {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
