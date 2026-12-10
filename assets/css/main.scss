@@ -69,9 +69,9 @@
   margin-bottom: 0 !important;
 }
 
-#markdown-toc {
-  display: block;
-  width: 100%;
-  box-sizing: border-box;
+.full-width-toc .sidebar__right {
   float: none;
+  width: 100%;
+  margin-left: 0;
+  margin-bottom: 1.5em;
 }
