@@ -25,7 +25,7 @@ Astrophotography is one of my favorite ways to share my passion for astronomy. T
 {% include toc toc_levels="2" %}
 </div>
 
-<div style="height:140px;"></div>
+<div style="height:40px;"></div>
 
 
 
