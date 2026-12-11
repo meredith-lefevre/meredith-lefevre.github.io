@@ -50,6 +50,13 @@ When I'm not doing physics, you can usually find me dancing, taking care of my m
     </li>
 
     <li>
+        <a href="https://clas.uiowa.edu/news/2026/11/regional-physics-conference-brings-researchers-and-students-iowa" target="_blank" rel="noopener">
+            <strong>Regional physics conference brings researchers and students to Iowa</strong>
+        </a>
+        <span style="color:#777;"> — Department of Physics and Astronomy News, November 2026</span>
+    </li>
+
+    <li>
         <a href="https://dailyiowan.com/2026/10/18/volunteers-share-their-love-of-astronomy-with-the-community-at-van-allen-halls-observation-night/" target="_blank" rel="noopener">
             <strong>Volunteers share their love of astronomy with the community at Van Allen Hall’s Observation Night</strong>
         </a>
@@ -58,7 +65,7 @@ When I'm not doing physics, you can usually find me dancing, taking care of my m
 
     <li>
         <a href="https://www.youtube.com/live/KaaVHnbjivk" target="_blank" rel="noopener">
-            <strong>DITV: Newscast - Wed, Oct 7, 2026</strong>
+            <strong>DITV: Newscast</strong>
         </a>
         <span style="color:#777;"> — Daily Iowan TV, October 2026</span>
     </li>
