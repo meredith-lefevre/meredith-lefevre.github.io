@@ -27,9 +27,63 @@ My research focuses on observational astrophysics, where I study stellar populat
 
 <div style="height:20px;"></div>
 
-Outside of research, I am passionate about science communication and outreach. I serve as an [Undergraduate NASA STEM Ambassador](https://www.iaspacegrant.org/ug-stem-ambassador-program/)for the [Iowa Space Grant Consortium](https://www.iaspacegrant.org), Outreach Coordinator for the [University of Iowa Society of Physics Students](https://uisps.org.uiowa.edu), and an undergraduate teaching assistant for the [Dept. of Physics and Astronomy](https://physics.uiowa.edu/), where I help teach introductory astronomy and lead public observing events at the Van Allen Observatory. I love sharing astronomy with others and finding creative ways to make science more accessible.
+Outside of research, I am passionate about science communication and outreach. I serve as an [Undergraduate NASA STEM Ambassador](https://www.iaspacegrant.org/ug-stem-ambassador-program/) for the [Iowa Space Grant Consortium](https://www.iaspacegrant.org), Outreach Coordinator for the [University of Iowa Society of Physics Students](https://uisps.org.uiowa.edu), and an undergraduate teaching assistant for the [Dept. of Physics and Astronomy](https://physics.uiowa.edu/), where I help teach introductory astronomy and lead public observing events at the Van Allen Observatory. I love sharing astronomy with others and finding creative ways to make science more accessible.
 
 When I'm not doing physics, you can usually find me dancing, taking care of my many houseplants, working on outreach events, or spending time under a telescope.
+
+---------
+
+<div style="height:20px;"></div>
+
+# Recent Features
+
+<p>
+    A selection of articles featuring my research, outreach, and work in astronomy.
+</p>
+
+<ul>
+    <li>
+        <a href="https://www.linkedin.com/posts/university-of-iowa-clas_why-does-the-moon-turn-red-during-a-lunar-activity-7534715699475304448-9Kom?utm_source=share&utm_medium=member_desktop&rcm=ACoAADxngzABkc6nSQ6KyPxdVgFCKWhHsev6RcM" target="_blank" rel="noopener">
+            <strong>Why does the moon turn red?</strong>
+        </a>
+        <span style="color:#777;"> — University of Iowa College of Liberal Arts and Sciences, December 2026</span>
+    </li>
+
+    <li>
+        <a href="https://dailyiowan.com/2026/10/18/volunteers-share-their-love-of-astronomy-with-the-community-at-van-allen-halls-observation-night/" target="_blank" rel="noopener">
+            <strong>Volunteers share their love of astronomy with the community at Van Allen Hall’s Observation Night</strong>
+        </a>
+        <span style="color:#777;"> — The Daily Iowan, October 2026</span>
+    </li>
+
+    <li>
+        <a href="https://www.youtube.com/live/KaaVHnbjivk" target="_blank" rel="noopener">
+            <strong>DITV: Newscast - Wed, Oct 7, 2026</strong>
+        </a>
+        <span style="color:#777;"> — Daily Iowan TV, October 2026</span>
+    </li>
+
+    <li>
+        <a href="https://stories.uiowa.edu/iowa-idea-takes-flight-iceland" target="_blank" rel="noopener">
+            <strong>The ‘Iowa Idea’ takes flight in Iceland</strong>
+        </a>
+        <span style="color:#777;"> — University of Iowa Stories, September 2026</span>
+    </li>
+
+    <li>
+        <a href="https://ciera.northwestern.edu/2026/09/11/undergraduate-students-become-full-time-researchers-for-a-summer-at-ciera/" target="_blank" rel="noopener">
+            <strong>Undergraduate students become full-time researchers for a summer at CIERA</strong>
+        </a>
+        <span style="color:#777;"> — CIERA News, September 2026</span>
+    </li>
+
+    <li>
+        <a href="https://physics.uiowa.edu/news/2025/11/hawk-eyes-science-team-presented-demos-pierce-elementary" target="_blank" rel="noopener">
+            <strong>Hawk-eyes on Science team presented demos at Pierce Elementary</strong>
+        </a>
+        <span style="color:#777;"> — Department of Physics and Astronomy News, November 2025</span>
+    </li>
+</ul>
 
 ---------
 
